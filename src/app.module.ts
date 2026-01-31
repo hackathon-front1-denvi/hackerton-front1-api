@@ -12,6 +12,7 @@ import { AppController } from './app.controller'
 import { ResponseInterceptor } from './common/response'
 import { AuthModule } from './modules/auth/auth.module'
 import { CodeModule } from './modules/code/code.module'
+import { MedicalModule } from './modules/medical/medical.module'
 import { PublicModule } from './modules/public/public.module'
 import { QueueModule } from './modules/queue/queue.module'
 import { XrayModule } from './modules/xray/xray.module'
@@ -53,6 +54,7 @@ import { XrayModule } from './modules/xray/xray.module'
     PublicModule,
     QueueModule,
     CodeModule,
+    MedicalModule,
     XrayModule,
   ],
   controllers: [AppController],

@@ -1,0 +1,25 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "desc", "caseStudy"],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 120,
+      "description": "진료 설명 제목"
+    },
+    "desc": {
+      "type": "string",
+      "minLength": 200,
+      "maxLength": 4000,
+      "description": "진료 설명 본문 (3~6문단, 문단 사이 빈 줄 포함)"
+    },
+    "caseStudy": {
+      "type": "string",
+      "minLength": 200,
+      "maxLength": 4000,
+      "description": "실제 사례 설명 (Markdown, 이미지 포함 가능)"
+    }
+  }
+}
