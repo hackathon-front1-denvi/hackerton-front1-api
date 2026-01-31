@@ -20,10 +20,7 @@ export class XrayController {
         threshold: { type: 'number', description: '최소 confidence (0-1)', example: 0.25 },
         overlap: { type: 'number', description: 'NMS IoU 중복 임계값 (0-1)', example: 0.5 },
         iou_threshold: { type: 'number', description: 'NMS IoU 중복 임계값 (0-1)', example: 0.5 },
-        classes: { type: 'string', description: '클래스 필터 (콤마 구분 문자열)', example: 'carie,coroa' },
         max_detections: { type: 'number', description: '최대 detection 수', example: 100 },
-        image: { type: 'string', description: '이미지 URL (POST 대신 사용)' },
-        format: { type: 'string', description: '출력 형식', example: 'json' },
         include_labels: { type: 'boolean', description: '라벨 포함 여부', example: true },
       },
     },
@@ -32,9 +29,7 @@ export class XrayController {
         value: {
           confidence: 0.25,
           overlap: 0.5,
-          classes: 'carie,coroa',
           max_detections: 100,
-          format: 'json',
           include_labels: true,
         },
       },
@@ -84,10 +79,7 @@ export class XrayController {
       threshold: this.toNumber(body.threshold),
       overlap: this.toNumber(body.overlap),
       iou_threshold: this.toNumber(body.iou_threshold),
-      classes: body.classes,
       max_detections: this.toNumber(body.max_detections),
-      image: body.image,
-      format: body.format,
       include_labels: this.toBoolean(body.include_labels),
     }
     return this.xrayInferenceService.infer(file?.buffer, options)
