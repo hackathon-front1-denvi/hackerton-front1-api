@@ -14,6 +14,7 @@ import { AuthModule } from './modules/auth/auth.module'
 import { CodeModule } from './modules/code/code.module'
 import { PublicModule } from './modules/public/public.module'
 import { QueueModule } from './modules/queue/queue.module'
+import { XrayModule } from './modules/xray/xray.module'
 
 @Module({
   imports: [
@@ -52,6 +53,7 @@ import { QueueModule } from './modules/queue/queue.module'
     PublicModule,
     QueueModule,
     CodeModule,
+    XrayModule,
   ],
   controllers: [AppController],
   providers: [
