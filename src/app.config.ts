@@ -29,7 +29,7 @@ export interface APPInterface {
 
 export const APP: APPInterface = {
   NAME: 'denvi-api',
-  SERVICE_NAME: 'YOURSAJU Ctrl',
+  SERVICE_NAME: 'DENVI Ctrl',
   PORT: 80,
   AWS: {
     REGION: 'ap-northeast-2',

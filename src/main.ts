@@ -53,8 +53,8 @@ async function bootstrap() {
   // Swagger 설정
   if (APP.ENV.nodeEnv === NODE_ENV.local || APP.ENV.nodeEnv === NODE_ENV.dev) {
     const config = new DocumentBuilder()
-      .setTitle('YOURSAJU API')
-      .setDescription('YOURSAJU API 문서')
+      .setTitle('DENVI API')
+      .setDescription('DENVI API 문서')
       .setVersion('1.0')
       .addBearerAuth(
         {
