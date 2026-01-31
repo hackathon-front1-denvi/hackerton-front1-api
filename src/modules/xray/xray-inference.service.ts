@@ -42,7 +42,7 @@ export class XrayInferenceService {
     }
     if (options?.image) query.set('image', options.image)
 
-    const url = `https://outline.roboflow.com/teeth-p7xzq/2?${query.toString()}`
+    const url = `https://serverless.roboflow.com/dental-jr0n2/1?${query.toString()}`
 
     try {
       const res = await axios.post(url, options?.image ? undefined : base64, {
