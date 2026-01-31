@@ -28,16 +28,16 @@ export interface APPInterface {
 }
 
 export const APP: APPInterface = {
-  NAME: 'yoursaju-api',
+  NAME: 'denvi-api',
   SERVICE_NAME: 'YOURSAJU Ctrl',
   PORT: 80,
   AWS: {
     REGION: 'ap-northeast-2',
-    DEV_ARN: 'arn:aws:iam::xxxx:role/dev-yoursaju-role-ctrl-be',
+    DEV_ARN: 'arn:aws:iam::xxxx:role/dev-denvi-role-ctrl-be',
   },
   LOCAL_ENDPOINT: 'http://localhost',
   LOCAL_WEBAPP_ENDPOINT: 'http://localhost:3000',
   ENV,
-  DEEPLINK_URL: 'https://yoursaju.kr',
+  DEEPLINK_URL: 'https://denvi.kr',
   BUILD_VERSION: buildVersion,
 }

@@ -16,7 +16,7 @@ export class AuthEmailService implements OnModuleInit {
 
   async onModuleInit() {
     const apiKey = (await this.configService.get('resendApiKey')) as string
-    this.fromEmail = ((await this.configService.get('resendFromEmail')) as string) || 'noreply@yoursaju.com'
+    this.fromEmail = ((await this.configService.get('resendFromEmail')) as string) || 'noreply@denvi.com'
     this.resend = new Resend(apiKey)
 
     // 템플릿 로드

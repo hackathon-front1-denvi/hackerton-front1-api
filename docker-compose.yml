@@ -1,6 +1,6 @@
 services:
   api:
-    container_name: yoursaju-api
+    container_name: denvi-api
     build:
       context: .
       dockerfile: Dockerfile
